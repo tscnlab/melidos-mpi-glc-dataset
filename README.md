@@ -2,7 +2,7 @@
 
 This repository contains the Max Planck Institute for Biological Cybernetics
 (MPI KYB) site data from the MeLiDos field study, refactored as a Global Light
-Commons (GLC) Schema 3.0.2 Data Package.
+Commons (GLC) Schema 4.0.0 Data Package.
 
 The source dataset is the [Personal light exposure dataset for Tuebingen,
 Germany](https://github.com/MeLiDosProject/GuidolinEtAl_Dataset_2025), archived
@@ -26,7 +26,7 @@ file, variable, and preprocessing metadata.
   concatenated chronologically and are represented as a separate,
   non-participant-associated environmental dataset.
 - The source metadata reports that devices were not calibrated and supplies no
-  calibration records. Because GLC 3.0.2 requires a calibration date, each
+  calibration records. Because GLC 4.0.0 requires a calibration date, each
   device uses its earliest documented deployment date as a clearly identified
   provisional proxy. These dates are not evidence that calibration occurred.
 - The lifestyle and health questionnaire is absent from the source dataset and
@@ -41,7 +41,7 @@ questionnaire, diary, wear-log, and study-timing files are supporting data.
 - `datapackage.json`: package descriptor
 - `data/`: GLC metadata and participant, sensor, questionnaire, diary, timing,
   and environmental CSV files
-- `schemas/3.0.2/`: schemas used for validation
+- `schemas/4.0.0/`: schemas used for validation
 - `glc_validation/`: reproducible refactoring scripts and reviewed variable
   metadata
 - `.github/workflows/validate-glc-dataset.yml`: automated GLC validation
